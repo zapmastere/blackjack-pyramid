@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
-<title>Blackjack Pyramid • Game Show</title><style>*{box-sizing:border-box}
+<title>Blackjack Pyramid • Review 03</title><style>*{box-sizing:border-box}
 :root{color-scheme:dark;--gold:#ffda81;--pale:#fff5d6;--a:#3ef1f0;--b:#ff719c;--line:#8499e04d;--ink:#071132;--cw:min(6.22vw,9.4vh,110px);--ch:calc(var(--cw)*1.28);--wheel:min(34.8vw,50vh,590px);--pad:clamp(12px,2.8vw,52px);font-family:"Trebuchet MS",Arial,sans-serif;background:#060b24;color:#fff8ea}
 body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;isolation:isolate;overflow-x:hidden}
 button,input{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;border:0;background:none;padding:0}
@@ -115,7 +115,7 @@ dialog::backdrop{background:#02061ece;backdrop-filter:blur(4px)}.modalHead{posit
  .bonusLayout .panel .big{font-size:28px}
 }
 @media(min-width:761px) and (min-aspect-ratio:10/11){
- body[data-phase="offers"]{--cw:min(6.22vw,8.15vh)}
+ body[data-phase="offers"]{--cw:min(6.22vw,8.15vh);--ch:calc(var(--cw)*1.28)}
  body[data-phase="offers"] main{gap:10px;padding-top:11px}
  body[data-phase="offers"] .player{gap:8px}
  body[data-phase="offers"] #desk{padding-block:11px}
@@ -126,6 +126,75 @@ dialog::backdrop{background:#02061ece;backdrop-filter:blur(4px)}.modalHead{posit
 }
 @media(max-width:845px) and (min-width:761px){.name h2{font-size:16px}.logo{gap:3px}.stat{font-size:9px}.nav{padding-inline:9px}#road{font-size:10px}.step{width:26px;height:26px}#actions.multi{max-width:55%}}
 @media(min-width:761px) and (min-aspect-ratio:10/11) and (max-height:780px){.bonusBoard{--cw:min(8.2vw,8.35vh)}}
+
+/* Review 03 */
+.still *, .still *::before,.still *::after{animation:none!important;transition:none!important}
+.player{gap:clamp(6px,1.07vh,16px)}
+.player:has(.tokens) .scores{border-radius:0 0 10px 10px;padding-block:clamp(6px,.94vh,12px)}
+.tokens{font-size:clamp(12px,1vw,17px);color:#d9e6ff;padding-bottom:clamp(7px,1vh,12px);font-weight:bold}
+.tokens b{color:var(--team);margin-left:.3em}
+.tokens.charged b{color:#ffe59a;text-shadow:0 0 8px #ffa95077}
+footer{padding-block:clamp(4px,.7vh,14px);gap:9px}
+footer label{display:flex;gap:8px;align-items:center;cursor:pointer;letter-spacing:.06em}
+footer input{accent-color:var(--gold);cursor:pointer}
+#motion{width:20px;height:20px}#volume{width:clamp(75px,9vw,155px);height:34px}
+#sound{border:1px solid #8da6e66f;background:#172456;min-height:38px;min-width:105px;border-radius:14px;text-decoration:none;color:var(--gold);padding:6px}
+#sound[aria-pressed=false]{color:#c2cee8;background:#111836}
+.soundbox{display:flex;align-items:center;gap:12px}
+#desk.dock{padding-inline:1.1%;flex-direction:row;text-align:left}
+body[data-turn="0"] #desk.dock{flex-direction:row-reverse;text-align:right}
+#desk.dock #announce{padding-inline:1.8%}
+#desk.dock #actions{flex:0 0 29%;flex-wrap:nowrap}
+#desk.dock .btn{min-width:0;flex:1;padding-inline:.6em;letter-spacing:.035em}
+#desk.dock .spin{flex:1.45;font-size:clamp(16px,1.6vw,28px)}
+#desk.dock .stand:only-child{flex:0 1 70%}
+.shirt{width:min(36vw,43vh);filter:drop-shadow(0 15px 18px #06051d9c);animation:entrance .75s both}
+.destination,.honor{display:flex;align-items:center;justify-content:center;gap:3vw;overflow-wrap:anywhere}
+.destination h3,.honor h3{color:var(--gold);font-size:clamp(19px,2vw,34px);margin:.35em 0}
+.honor{background:radial-gradient(ellipse at 25% 10%,#8b4376aa,transparent 45%),linear-gradient(145deg,#351650,#0a153d 80%);border:2px solid var(--gold)}
+.honor .cardrow{--cw:min(6.8vw,8vh);--ch:calc(var(--cw)*1.28);margin:18px auto}
+.mars{width:min(17vw,20vh);aspect-ratio:1;border-radius:50%;flex:none;
+ background:radial-gradient(ellipse at 40% 99%,#fff4d3 0 4%,transparent 10%),radial-gradient(ellipse at 30% 41%,#9d4024ba 2%,transparent 9%),radial-gradient(ellipse at 30% 72%,#74283799 5%,transparent 17%),repeating-linear-gradient(174deg,#f99a574a 0 2%,transparent 6% 10%),linear-gradient(#f6b379,#b84e2f 40%,#df7346 57%,#843134);
+ box-shadow:inset .45vw .35vw 1.1vw #ffe3a899,inset -3vw -1vw 3.6vw #080d2dfc,0 0 38px #ec6d4455;animation:entrance .8s both}
+@keyframes entrance{from{opacity:.05;transform:translateY(14px) scale(.91)}}
+.tally{display:flex;justify-content:center;align-items:center;gap:4vw;margin:1.4vh 0;color:var(--gold);font-size:clamp(16px,1.55vw,25px)}
+.tally b:first-child{color:var(--a)}.tally b:last-child{color:var(--b)}
+.finalGrid{margin-top:1.5vh}
+#actions.multi{gap:9px}
+@media(min-width:691px) and (max-aspect-ratio:10/11){
+ #desk.dock #actions{flex-basis:44%}
+ #desk:not(.dock){flex-direction:row;text-align:left}
+ #desk:not(.dock) #actions{max-width:50%}
+ #actions.multi .btn{padding-inline:5px}
+ .player{gap:6px;padding-top:7px}
+ :root{--cw:min(10.2vw,5.55svh);--wheel:min(48vw,27svh)}
+ .honor{flex-direction:column}.honor .cardrow{--cw:9vw}
+}
+@media(max-width:1050px){footer span:nth-child(2){display:none}#desk.dock .btn{padding-inline:6px;font-size:13px}#desk.dock .spin{font-size:16px}}
+@media(max-width:690px){
+ .destination,.honor{flex-direction:column}
+ footer{flex-wrap:wrap;justify-content:center}.soundbox{gap:4px}
+ #desk.dock #actions{flex-direction:column;flex-basis:41%;align-items:stretch}
+ .tokens{font-size:10px}.honor .cardrow{--cw:11vw}
+ #desk.dock .btn{font-size:12px}
+ .tally{font-size:13px}.tally span{font-size:10px}
+}
+
+@media(min-width:761px) and (min-aspect-ratio:10/11) and (max-height:830px){
+ body[data-phase="offers"]{--cw:min(6.2vw,7.45vh)}
+ body[data-phase="offers"] .player{gap:6px}
+ body[data-phase="offers"] #desk{padding-block:9px}
+ body[data-phase="offers"] #actions.multi .btn{min-height:44px}
+ body[data-phase="look"] #desk{padding-block:12px}
+}
+@media(min-width:761px) and (min-aspect-ratio:10/11) and (max-height:740px){
+ body[data-phase="offers"]{--cw:min(6.22vw,7.1vh)}
+}
+@media(min-width:691px) and (max-aspect-ratio:10/11){
+ body[data-phase="look"] #actions{display:grid;grid-template-columns:1fr 1fr}
+ body[data-phase="look"] #actions .btn:first-child{grid-column:span 2}
+ body[data-phase="look"] #actions .btn{padding-inline:8px}
+}
 </style></head><body>
 <div class="set" aria-hidden="true"><div class="beams"></div><div class="bulbs"></div><div class="floor"></div></div>
 <header>
@@ -142,26 +211,36 @@ dialog::backdrop{background:#02061ece;backdrop-filter:blur(4px)}.modalHead{posit
 <section id="feature" hidden></section>
 <section id="desk" aria-label="Turn controls"><div id="announce" aria-live="polite" aria-atomic="true"></div><div id="actions"></div></section>
 </main>
-<footer><span>★ &nbsp; TWO-PLAYER SHOW</span><span>Illustrative credits only · No cash value</span><button data-act="names" class="textbtn">Edit names</button></footer>
+<footer><span>★ &nbsp; TWO-PLAYER SHOW</span><span>Fictional prizes · No cash value</span><div class="soundbox"><button id="sound" class="textbtn" aria-pressed="true" data-act="sound">Sound on</button><input id="volume" type="range" aria-label="Effects volume" value="55" min="0" max="100"></div><label><input type="checkbox" id="motion">Reduce motion</label><button data-act="names" class="textbtn">Edit names</button></footer>
 <dialog id="modal" aria-labelledby="modalTitle"></dialog>
 <script>'use strict';
 const ranks=['2','3','4','5','6','7','8','9','10','J','Q','K','A'],suits=['♠','♥','♣','♦'];
-const spaces=['1','Your choice','2','3','Sneak peek','4','Blind trade','5','6','Bonus / Open trade'];
-const prize={natural:100,five:150,six:300,open:25,exact:[0,200,350,500],under:[0,0,75,125],grand:2000};
+const spaces=['1','Your Choice / Free Spin','2','3','Sneak peek','4','Blind trade','5','6','Bonus / Open trade'];
+const prize={natural:100,five:200,six:300,open:25,exact:[0,250,200,300],under:[0,0,50,300],grand:2000};
 const rank=c=>c%13, card=c=>ranks[rank(c)]+suits[Math.floor(c/13)],sum=a=>a.reduce((x,y)=>x+y,0);
 function total(a){
  let t=sum(a.map(c=>rank(c)===12?1:Math.min(10,2+rank(c))));
  return t<=11&&a.some(c=>rank(c)===12)?t+10:t
 }
-function exact21(a){
- for(let m=(1<<a.length)-1;m>0;m--){let part=a.filter((_,i)=>m>>i&1);if(total(part)===21)return part}
- return []
-}
 function payout(i,kept){
- let exact=exact21(kept);
- if(i>0&&exact.length)return {value:prize.exact[i],label:'21 with '+exact.map(card).join(' + ')};
- if(i>1&&kept.length===i+1&&total(kept)<21)return {value:prize.under[i],label:'Full row under 21'};
- return {value:0,label:i===0?'Warm-up row':kept.length!==i+1?'Partial row without 21':'No row award'}
+ const t=total(kept),n=kept.length,k=kept[0],special=card(k??0);
+ let v=0,why='No award';
+ if(i===0){
+  if(n&&special==='A♠'){v=250;why='Ace of spades'}
+  else if(n&&['J♠','J♣'].includes(special)){v=100;why='Black jack '+special}
+  else why=n?'Only J♠, J♣ or A♠ scores here':'No card retained'
+ }else if(t===21&&n>=2){
+  v=prize.exact[i];why=i===1?'Two-card blackjack':'All retained cards total 21'
+ }else if(i===1)why='Both cards must make 21';
+ else if(n===i+1&&t<21){v=prize.under[i];why='Full row under 21'}
+ else why=t>21?'All retained cards total over 21':'Under 21 needs the full row';
+ let soft=t!==sum(kept.map(c=>rank(c)===12?1:Math.min(10,rank(c)+2)));
+ const expression=kept.map(c=>{
+   let a=rank(c),val=a===12?(soft?11:1):Math.min(10,a+2);
+   if(a===12)soft=false;
+   return card(c)+' ('+val+')'
+ }).join(' + ')||'No cards';
+ return {value:v,label:why,kept:kept.slice(),total:t,detail:n+'/'+(i+1)+' kept • '+expression+' = '+t+' • '+why}
 }
 function randomIndex(n){
  const u=new Uint32Array(1),bound=4294967296-4294967296%n;
@@ -177,20 +256,20 @@ const value=p=>total(hand(p)),can=(p,i)=>Number.isInteger(i)&&i>=0&&i<6&&!p.up[i
 function compare(a,b){return a>21?b>21?-1:1:b>21?0:a===b?-1:a>b?0:1}
 class Show{
  constructor(rnd=randomIndex,names=['Player 1','Player 2']){
-  this.random=rnd;this.people=names.map(name=>({name,points:0,credits:0}));this.match=1;this.results=[];this.startRound(1)
+  this.random=rnd;this.people=names.map(name=>({name,points:0,game:0,held:0,earned:0}));this.match=1;this.hall=[];this.results=[];this.startRound(1)
  }
  get p(){return this.people[this.turn]}get q(){return this.people[1-this.turn]}
  get aim(){return this.round*10}
  msg(phase,title,info=''){this.phase=phase;this.title=title;this.info=info}
  resetDeck(){this.deck=shuffle(this.random);this.bin=[];this.pair=null;this.bonus=null}
  startRound(n,tie=false){
-  this.round=n;this.tie=tie;this.resetDeck();this.turn=(n+this.match-2+Number(tie))%2;this.events=[];this.landed=null;this.pick=null;
+  this.pending=null;this.kind=null;this.lastCall=null;this.lastWinner=-1;this.round=n;this.tie=tie;this.resetDeck();this.turn=(n+this.match-2+Number(tie))%2;this.events=[];this.landed=null;this.pick=null;
   for(let p of this.people)Object.assign(p,{cards:this.deck.splice(0,6),up:Array(6).fill(false),done:'',awards:[]});
   if(tie)this.msg('quick','Quick 21','Points are tied. Choose a number to draw. Alternate after each draw or stand.');
   else this.msg('main',this.p.name+' opens round '+n,'Spin to reveal a numbered card. Get close to 21 without going over.')
  }
  award(p,n,label){
-  p.credits+=n;
+  p.game+=n;
   if(!this.tie)this.events.push(p.name+'  +'+n+'  ·  '+label)
  }
  outcome(message,pass){
@@ -200,25 +279,44 @@ class Show{
    if(!this.tie){
     let key=n===2&&t===21?'natural':n===5?'five':n===6?'six':'';
     if(key&&!p.awards.includes(key)){
-     let label={natural:'Natural blackjack',five:'Five safe cards',six:'Six safe cards'}[key];
+     let label={natural:'Natural blackjack',five:'Five Face Up',six:'Full Face'}[key];
      p.awards.push(key);this.award(p,prize[key],label);message+=' • '+label+' +'+prize[key]
     }
    }
-   if(n===6){p.done='Six cards';message+=' • Hand complete'}
+   if(n===6){
+    p.done='Six cards';message+=' • Hand complete';
+    if(!this.tie&&t===21){
+     this.hall.push({name:p.name,who:this.turn,match:this.match,round:this.round,cards:h.slice()});
+     return this.msg('hall','THE BLACKJACK PYRAMID','Five Face Up +200 and Full Face +300. Hall of Honor recognition adds no extra points.')
+    }
+   }
   }
+  if(pass&&!this.tie&&!p.done&&!this.q.done&&p.held)return this.offerSpin(message,false);
   this.resume(message,pass||!!p.done||this.tie)
  }
+ offerSpin(message,repeat){
+  this.pending={message,repeat};this.pick=null;
+  this.msg('free',message,this.p.name+' • Use one Free Spin to continue or save it and '+(this.q.done?'score the round.':'pass the turn.'))
+ }
+ free(use){
+  if(this.phase!=='free'||!this.pending)return;
+  let {message,repeat}=this.pending;this.pending=null;
+  if(use){this.p.held--;return this.resume(this.p.name+' uses a Free Spin • Spin again')}
+  if(repeat&&this.q.done)this.p.done='Turn over';
+  this.resume(message+' • Free Spin saved',true)
+ }
+ get mayStand(){return !this.p.done&&(hand(this.p).length>0||this.q.done==='Bust')}
  resume(message,pass=false){
   this.pick=null;
   if(this.people.every(p=>p.done))return this.score(message);
   let was=this.turn;
   if(pass&&!this.q.done)this.turn=1-this.turn;
-  let next=this.p.name+(this.tie?' • Pick a card or stand.':hand(this.p).length?' • Spin or stand.':' • Spin the wheel.');
+  let next=this.p.name+(this.tie?(this.mayStand?' • Pick a card or stand.':' • Pick a card.'):this.mayStand?' • Spin or stand.':' • Spin the wheel.');
   if(pass&&was===this.turn)next='Turn ended. '+this.q.name+' is out of play. '+next;
   this.msg(this.tie?'quick':'main',message,next)
  }
  stand(){
-  if(!['main','quick'].includes(this.phase)||!hand(this.p).length||this.p.done)return;
+  if(!['main','quick'].includes(this.phase)||!this.mayStand)return;
   this.p.done='Stood';this.resume(this.p.name+' stands on '+value(this.p),true)
  }
  spin(){
@@ -230,14 +328,19 @@ class Show{
   const label=spaces[this.landed],i=Number(label)-1,a=this.p,b=this.q;
   if(!isNaN(i)){
    if(a.up[i]){
+    if(a.held)return this.offerSpin('No. '+label+' is already up',true);
     if(b.done)a.done='Turn over';
     return this.resume('No. '+label+' is already up • Turn over',true)
    }
    a.up[i]=true;return this.outcome('No. '+label+' reveals '+card(a.cards[i]),false)
   }
-  if(label==='Your choice'){
-   if(!hand(a).length||!hidden(a).length)return this.resume('Your choice • No eligible swap. Spin again.');
-   this.msg('swap','Your choice','Choose one of your face-up cards to exchange, or keep your hand.')
+  if(label==='Your Choice / Free Spin'){
+   if(!hand(a).length){
+    if(a.earned>=2)return this.resume('Free Spin limit reached • Spin again');
+    a.held++;a.earned++;return this.resume(a.name+' earns one Free Spin • Spin again')
+   }
+   if(!hidden(a).length)return this.resume('Your choice • No eligible swap. Spin again.');
+   this.msg('swap','Your Choice / Free Spin','Choose one of your face-up cards to exchange, or keep your hand.')
   }else if(label==='Sneak peek'){
    if(!hidden(a).length)return this.resume('Sneak peek • No hidden card. Spin again.');
    this.msg('peek','Sneak peek','Choose a hidden card on your board to inspect.')
@@ -270,7 +373,7 @@ class Show{
    case 'swapTo':{
     let j=this.pick;[a.cards[i],a.cards[j]]=[a.cards[j],a.cards[i]];
     this.outcome('Your choice • '+card(a.cards[j])+' is now up',true);break}
-   case 'peek':this.pick=i;this.msg('look','Sneak peek','Take the card to end your turn, or discard it for a fresh hidden card.');break;
+   case 'peek':this.pick=i;this.msg('look','Sneak Peek','Both players see this card. Take it to end your turn. Save it face down or discard it for a new card to spin again.');break;
    case 'blind':
     if(!hidden(b).length)return this.resume('No eligible card. Spin again.');
     this.pick=i;this.msg('blindOther','Blind trade • '+a.name+' #'+(i+1),'Choose a hidden card on '+b.name+'’s board. Both cards stay face down.');break;
@@ -281,36 +384,57 @@ class Show{
   let a=this.p,b=this.q,i=this.pick,j=this.other,open=this.phase==='offers';
   if(['swap','swapTo'].includes(this.phase)&&what==='pass')return this.resume('Hand unchanged • Spin again');
   if(!open&&this.phase!=='look')return;
+  if(what==='keepHidden'&&!open)return this.resume('Card stays face down • Spin again');
   if(what==='pass'&&open)return this.resume('Both cards stay hidden • Spin again');
   if(what==='mine'||(what==='theirs'&&open)){
    if(what==='theirs')[a.cards[i],b.cards[j]]=[b.cards[j],a.cards[i]];
    a.up[i]=true;return this.outcome(a.name+' takes '+card(a.cards[i]),true)
+  }
+  if(what==='dropBoth'&&open){
+   if(this.deck.length<2)return;
+   this.bin.push(a.cards[i],b.cards[j]);a.cards[i]=this.deck.pop();b.cards[j]=this.deck.pop();
+   return this.resume('Two fresh face-down cards • Spin again')
   }
   if(what==='dropMine'||(what==='dropOther'&&open)){
    if(!this.deck.length)return;
    let [p,k]=what==='dropMine'?[a,i]:[b,j];this.bin.push(p.cards[k]);p.cards[k]=this.deck.pop();
    this.resume('Fresh hidden card on '+p.name+'’s board • Spin again')
   }
-  if(what==='noStock'&&!this.deck.length&&!open)this.resume('Deck empty • Card left hidden')
+
  }
  score(reason){
-  let [a,b]=this.people,w=compare(value(a),value(b));this.lastWinner=w;
-  if(this.tie){
-   if(w>=0)return this.qualified(w,'Quick 21');
-   this.turn=this.match-1;this.reference();return
+  const [a,b]=this.people,w=compare(value(a),value(b));
+  this.lastWinner=w;this.endReason=reason;
+  if(w===-1){
+   this.deadlock=value(a)>21?'Both hands busted':'Equal hands on '+value(a);
+   this.kind=this.tie?'quick':'round';
+   this.turn=this.tie?this.match-1:1-this.turn;
+   return this.reference()
   }
-  if(w>=0)this.people[w].points+=this.aim;
-  this.msg('roundEnd',w<0?'Push • No points':this.people[w].name+' wins '+this.aim+' points',reason+'  •  '+a.name+' '+value(a)+'  /  '+b.name+' '+value(b))
+  const why=value(this.people[1-w])>21?this.people[1-w].name+' busted. The safe hand wins.':value(this.people[w])+' is closer to 21 than '+value(this.people[1-w])+'.';
+  if(this.tie)return this.qualified(w,'Quick 21 • '+why);
+  this.setRound(w,reason)
+ }
+ setRound(w,reason){
+  this.lastWinner=w;this.people[w].points+=this.aim;
+  this.msg('roundEnd',this.people[w].name+' wins '+this.aim+' match points',reason+' • '+this.people.map(p=>p.name+' '+value(p)).join(' / '))
  }
  reference(){
-  this.resetDeck();this.pair=[this.deck.pop(),this.deck.pop()];this.msg('sudden','Higher or lower?',this.p.name+' calls the next card against this reference. A correct call wins the match. An incorrect call gives it to '+this.q.name+'.')
+  this.resetDeck();this.pair=[this.deck.pop(),this.deck.pop()];this.lastCall=null;
+  const stakes=this.kind==='round'?'the '+this.aim+' match points':this.kind==='quick'?'this match':'the game';
+  this.msg('sudden',this.p.name+' calls higher or lower',this.deadlock+'. A correct call wins '+stakes+'. A miss gives the win to '+this.q.name+'.')
  }
  call(up){
   if(this.phase==='sudden'){
-   let d=rank(this.pair[1])-rank(this.pair[0]);
-   if(!d)return this.msg('redraw','Equal ranks • New pair','The same caller tries again.');
-   let win=(d>0)===up?this.turn:1-this.turn;
-   this.qualified(win,card(this.pair[0])+' → '+card(this.pair[1])+' • '+this.p.name+' called '+(up?'higher':'lower'));return
+   const [a,b]=this.pair,d=rank(b)-rank(a);
+   this.lastCall={caller:this.turn,up,ref:a,target:b,correct:d!==0&&(d>0)===up};
+   let line=this.p.name+' called '+(up?'higher':'lower')+' • '+card(a)+' → '+card(b);
+   if(!d)return this.msg('redraw','Equal ranks • No penalty',line+'. Draw a fresh pair for '+this.p.name+'.');
+   let w=this.lastCall.correct?this.turn:1-this.turn;
+   line+=' • '+(this.lastCall.correct?'Correct':'Incorrect');
+   if(this.kind==='round')return this.setRound(w,line);
+   if(this.kind==='quick')return this.qualified(w,'Quick 21 • '+this.deadlock+' • '+line);
+   return this.finish(w,line)
   }
   if(this.phase!=='call')return;
   let b=this.bonus,i=b.i,r=b.row,c=b.cards[i],ref=b.refs[r],d=rank(c)-rank(ref);
@@ -319,14 +443,29 @@ class Show{
   this.msg('answer',result,card(c)+' against '+card(ref)+' • '+(up?'Higher':'Lower')+' called.')
  }
  qualified(w,why){
-  this.turn=w;this.winner=w;this.results.push({points:this.people.map(p=>p.points),winner:w,why,bonus:0});
-  this.msg('qualified',this.p.name+' wins match '+this.match,why+' • A ten-card bonus pyramid awaits.')
+  this.turn=w;this.winner=w;
+  const bonusPoints=this.tie?0:({60:100,50:40,40:20}[this.p.points]||0);
+  this.sweep=!this.tie&&this.p.points===60;
+  this.p.game+=bonusPoints;
+  this.results.push({points:this.people.map(p=>p.points),winner:w,why,bonus:0,bonusPoints,sweep:this.sweep});
+  for(let p of this.people){p.held=0;p.earned=0}
+  this.msg('qualified',this.p.name+' wins match '+this.match,why+' • '+(this.tie?'No match-win game points':'+'+bonusPoints+' game points'+(this.sweep?' and one Mulligan':'')))
  }
  dealBonus(){
-  this.resetDeck();this.tie=false;this.landed=null;this.bonus={i:0,row:0,refs:this.deck.splice(0,4),cards:this.deck.splice(0,10),keep:Array(10).fill(null),rows:[],credits:0};
+  this.resetDeck();this.tie=false;this.kind=null;this.landed=null;
+  this.bonus={i:0,row:0,refs:this.deck.splice(0,4),cards:this.deck.splice(0,10),keep:Array(10).fill(null),rows:[],points:0,mulligan:this.sweep,used:null};
   this.msg('memory','Remember the middle card','Card 5 will flash once. Then call each card against the reference on its left.')
  }
  flash(){if(this.phase==='memory')this.msg('flash','Remember card 5','One look before the pyramid closes.')}
+ get canReplace(){
+  let b=this.bonus;
+  return !!(this.phase==='call'&&b&&b.mulligan&&b.i===[0,1,3,6][b.row]&&this.deck.length)
+ }
+ replaceRef(){
+  if(!this.canReplace)return;
+  const b=this.bonus,r=b.row,old=b.refs[r];this.bin.push(old);b.refs[r]=this.deck.pop();b.mulligan=false;b.used=r;
+  this.msg('call','Mulligan • '+card(old)+' → '+card(b.refs[r]),'Replacement is final. Call card '+(b.i+1)+' against '+card(b.refs[r])+'.')
+ }
  prompt(){
   const b=this.bonus;
   this.msg('call','Card '+(b.i+1)+' of 10', 'Higher or lower than '+card(b.refs[b.row])+'? Equal ranks stay face up.')
@@ -336,17 +475,21 @@ class Show{
   let b=this.bonus,r=b.row;b.i++;
   if(b.i!==[1,3,6,10][r])return this.prompt();
   let kept=b.cards.slice(0,b.i).filter((_,i)=>i>=b.i-r-1&&b.keep[i]),pay=payout(r,kept);
-  b.rows.push(pay);b.credits+=pay.value;this.p.credits+=pay.value;
+  b.rows.push(pay);b.points+=pay.value;this.p.game+=pay.value;
   if(r===3){
-   let perfect=b.keep.every(Boolean);
-   if(perfect){b.credits+=prize.grand;this.p.credits+=prize.grand}
-   this.results[this.match-1].bonus=b.credits;
-   this.msg('bonusEnd',perfect?'All ten! Grand prize +2,000':b.keep.filter(Boolean).length+' of 10 retained',this.p.name+' adds '+b.credits.toLocaleString('en-US')+' bonus credits.');return
+   const perfect=b.keep.every(Boolean);b.perfect=perfect;
+   if(perfect){b.points+=prize.grand;this.p.game+=prize.grand}
+   this.results[this.match-1].bonus=b.points;
+   this.msg('bonusEnd',perfect?'All ten retained! +2,000 game points':b.keep.filter(Boolean).length+' of 10 retained • +'+b.points+' game points','Row 4 • '+pay.detail+' • +'+pay.value);return
   }
-  this.msg('rowEnd','Row '+(r+1)+' complete'+(pay.value?' • +'+pay.value+' credits':''),pay.label+' • '+kept.length+' of '+(r+1)+' retained.')
+  this.msg('rowEnd','Row '+(r+1)+' complete • +'+pay.value+' game points',pay.detail)
+ }
+ finish(w,why){
+  this.champion=w;this.turn=w;this.msg('final',this.p.name+' wins the game!',why+' • The trip is fictional. No cash value or real prize.')
  }
  next(){
   switch(this.phase){
+   case 'hall':return this.resume(this.p.name+' • The Blackjack Pyramid • Full Face +300',true);
    case 'roundEnd':
     if(this.round<3)return this.startRound(this.round+1);
     let [a,b]=this.people;
@@ -356,13 +499,21 @@ class Show{
    case 'qualified':return this.dealBonus();
    case 'memory':return this.flash();
    case 'rowEnd':this.bonus.row++;return this.prompt();
-   case 'bonusEnd':
+   case 'bonusEnd':{
     this.bonus=null;
-    if(this.match===2)return this.msg('final','That’s the show!','Two matches complete. Credits are for fun and have no cash value.');
-    this.people.forEach(p=>p.points=0);this.match=2;this.startRound(1);break;
+    if(this.match===2){
+     let [x,y]=this.people;
+     if(x.game===y.game){
+      this.kind='game';this.deadlock='Game points tied at '+x.game;this.turn=1-this.turn;return this.reference()
+     }
+     return this.finish(+(y.game>x.game),'Highest combined game points across both matches')
+    }
+    this.people.forEach(p=>p.points=0);this.match=2;this.startRound(1);break
+   }
   }
  }
 }
+
 const $=id=>document.getElementById(id),esc=x=>String(x).replace(/[&<>"']/g,a=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[a]));
 const fmt=n=>n.toLocaleString('en-US');
 function wheelSVG(){
@@ -372,7 +523,7 @@ function wheelSVG(){
  '<linearGradient id="brass" x2="0.2" y2="1"><stop stop-color="#ffefbc"/><stop offset=".25" stop-color="#e59531"/><stop offset=".51" stop-color="#ffec95"/><stop offset=".77" stop-color="#ad5c23"/><stop offset="1" stop-color="#ffd678"/></linearGradient>'+
  '<radialGradient id="shine"><stop stop-color="#000a25" stop-opacity=".75"/><stop offset=".76" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#000314" stop-opacity=".39"/></radialGradient>'+
  '<radialGradient id="light"><stop stop-color="#fff"/><stop offset=".4" stop-color="#fffacd"/><stop offset=".65" stop-color="#ffc14e"/><stop offset="1" stop-color="#f57b0c" stop-opacity="0"/></radialGradient>'+
- '<radialGradient id="hub" cx=".35" cy=".15" r=".9"><stop stop-color="#444a97"/><stop offset="1" stop-color="#080d2f"/></radialGradient></defs>';
+ '<radialGradient id="hub" cx=".35" cy=".15" r=".9"><stop stop-color="#444a97"/><stop offset="1" stop-color="#080d2f"/></radialGradient><g id="peg"><circle cx="300" cy="57" r="8.6" fill="#381b37"/><circle cx="300" cy="55" r="6.7" fill="url(#brass)"/><circle cx="299" cy="53" r="3.1" fill="#fff5ca"/></g></defs>';
  const ring=(r,fill,line='none',w=0)=>'<circle cx="300" cy="300" r="'+r+'" fill="'+fill+'" stroke="'+line+'" stroke-width="'+w+'"/>';
  a+=ring(290,'url(#brass)','#ffea9b',3)+ring(280,'#622d22','#a85f21',3)+ring(274,'#2c1636')+ring(252,'url(#brass)');
  for(let i=0;i<48;i++)a+='<circle transform="rotate('+i*7.5+' 300 300)" cx="300" cy="36" r="10.5" fill="url(#light)"/>';
@@ -383,13 +534,14 @@ function wheelSVG(){
  a+=ring(243,'url(#shine)','#fff0c0',2);
  for(let i=0;i<10;i++){
   let words=labels[i],multi=words.length===2;
-  a+='<g transform="rotate('+i*36+' 300 300)"><circle cx="224.9" cy="68.9" r="7.5" fill="url(#brass)" stroke="#603715" stroke-width="2"/><g transform="translate(300 129)" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="1000" fill="#fff8df" style="paint-order:stroke;stroke:#13143355;stroke-width:2px;filter:drop-shadow(0 4px 0 #150a3a60)">';
-  if(!multi)a+='<text y="25" font-size="76">'+words[0]+'</text>';
+  a+='<g transform="rotate('+i*36+' 300 300)"><g class="pegs"><use href="#peg" transform="rotate(-18 300 300)"/><use href="#peg" transform="rotate(-6 300 300)"/><use href="#peg" transform="rotate(6 300 300)"/></g><g transform="translate(300 129)" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="1000" fill="#fff8df" style="paint-order:stroke;stroke:#13143355;stroke-width:2px;filter:drop-shadow(0 4px 0 #150a3a60)">';
+  if(i===1)a+='<text y="-17" font-size="23">YOUR</text><text y="7" font-size="22">CHOICE</text><text y="29" fill="#fff8bd" font-size="15" textLength="78" lengthAdjust="spacingAndGlyphs">FREE SPIN</text>';
+  else if(!multi)a+='<text y="25" font-size="76">'+words[0]+'</text>';
   else a+='<text y="-3" font-size="'+(i===9?26:24)+'">'+words[0]+'</text><text y="22" textLength="'+(i===9?91:80)+'" lengthAdjust="spacingAndGlyphs" font-size="'+(i===9?16:22)+'">'+words[1]+'</text>';
   a+='</g></g>'
  }
  a+='</g>'+ring(86,'#38193188')+ring(79,'url(#brass)','#fff0bc',2)+ring(69,'url(#hub)','#733921',2)+ring(61,'none','#ffd779',1);
- a+='<path d="M300 248L353 334H247Z" stroke="#ffd779" stroke-width="3" fill="none"/><text x="300" y="324" fill="#fff1b0" stroke="#141943" stroke-width="6" paint-order="stroke" text-anchor="middle" font-family="Arial Black,Arial" font-weight="1000" font-size="58">21</text><g style="filter:drop-shadow(0 5px 3px #210328a0)"><path d="M271 8Q300 -3 329 8L300 79Z" fill="#d52a52" stroke="#fff4bd" stroke-width="5"/><circle cx="300" cy="22" r="9" fill="url(#brass)"/></g></svg>';return a
+ a+='<path d="M300 248L353 334H247Z" stroke="#ffd779" stroke-width="3" fill="none"/><text x="300" y="324" fill="#fff1b0" stroke="#141943" stroke-width="6" paint-order="stroke" text-anchor="middle" font-family="Arial Black,Arial" font-weight="1000" font-size="58">21</text><g id="flapper" style="filter:drop-shadow(0 5px 3px #210328a0)"><path d="M271 8Q300 -3 329 8L300 79Z" fill="#d52a52" stroke="#fff4bd" stroke-width="5"/><circle cx="300" cy="22" r="9" fill="url(#brass)"/></g></svg>';return a
 }
 const one=(tag,html)=>$(tag).innerHTML=html;
 const pad=v=>String(v).padStart(2,'0');
@@ -407,14 +559,19 @@ function available(w,i){
 }
 let lastUp=[[],[]];
 function player(w){
- let p=g.people[w],active=g.turn===w&&!p.done,won=g.phase==='roundEnd'&&g.lastWinner===w;
- let flag=won?'Winner':p.done||(active?'Your turn':'Waiting'),order=0;
+ let p=g.people[w],active=g.turn===w&&(!p.done||['sudden','redraw'].includes(g.phase))&&g.phase!=='qualified',won=(g.phase==='roundEnd'&&g.lastWinner===w)||(g.phase==='qualified'&&g.winner===w);
+ let flag=won?'Winner':active&&p.done?'Caller':p.done||(active?'Your turn':'Waiting'),order=0;
  let cards=[1,2,3].map(n=>'<div class="cardrow">'+Array.from({length:n},()=>{
   let i=order++,select=w===g.turn&&g.pick===i&&['swapTo','offerOther','blindOther','offers','look'].includes(g.phase);
   return tile(p.up[i]?p.cards[i]:null,i+1,(select?'sel ':'')+(p.up[i]&&!lastUp[w][i]?'appear':''),available(w,i)?'pick-'+w+'-'+i:'',p.name+' slot '+(i+1))
  }).join('')+'</div>').join('');
  lastUp[w]=p.up.slice();let el=$('p'+w);el.classList.toggle('on',active||won);
- el.innerHTML='<div class="name"><h2>'+shortName(p)+'</h2><span class="badge '+(p.done==='Bust'?'bust':'')+'">'+flag+'</span></div><div class="pyramid">'+cards+'</div><div class="readout">Hand <strong>'+value(p)+'</strong></div><div class="scores"><div class="stat"><span class="scoreval">'+pad(p.points)+'</span>Match pts</div><div class="stat"><span class="scoreval">'+fmt(p.credits)+'</span>Credits</div></div>'
+ el.innerHTML='<div class="name"><h2>'+shortName(p)+'</h2><span class="badge '+(p.done==='Bust'?'bust':'')+'">'+flag+'</span></div><div class="pyramid">'+cards+'</div><div class="readout">Hand <strong>'+value(p)+'</strong></div><div class="scores"><div class="stat"><span class="scoreval">'+pad(p.points)+'</span>Match pts</div><div class="stat"><span class="scoreval">'+fmt(p.game)+'</span>Game points</div></div>'+(!g.tie?'<div class="tokens '+(p.held?'charged':'')+'">Free Spins <b>'+p.held+' held</b> · '+p.earned+'/2 earned</div>':'')
+}
+
+function comparePair(){
+ const show=!!g.lastCall;
+ return '<div class="faceLine"><div>'+tile(g.pair[0],0)+'<span class="mini">Reference</span></div><div>'+tile(show?g.pair[1]:null,'?',show?'appear':'')+'<span class="mini">Target</span></div></div>'
 }
 function middle(){
  let phase=g.phase,info='',tag='',label='',spinning=phase==='spin';
@@ -422,30 +579,54 @@ function middle(){
   tag=phase==='look'?'Sneak peek':'Open trade';
   info='<div class="faceLine"><div>'+tile(g.p.cards[g.pick],'','appear')+'<span class="mini">Yours</span></div>'+(phase==='offers'?'<div>'+tile(g.q.cards[g.other],'','appear')+'<span class="mini">Theirs</span></div>':'')+'</div>';
   label='Only a taken card counts.'
- }else if(g.tie||phase==='roundEnd'){
-  tag=phase==='roundEnd'?'Round '+g.round:g.phase==='quick'?'Quick 21':'Sudden death';
-  if(g.pair)info='<div class="faceLine"><div>'+tile(g.pair[0],0)+'<span class="mini">Reference</span></div><div>'+tile(g.phase==='redraw'?g.pair[1]:null,'?')+'<span class="mini">Next card</span></div></div>';
-  else info='<h2>'+(phase==='quick'?'Pick a number':esc(g.title))+'</h2>';
-  label=phase==='quick'?'No wheel • Alternate draws':phase==='roundEnd'?g.people.map(p=>shortName(p)+' &nbsp; '+p.points).join(' &nbsp; / &nbsp; '):'Ace high • Equal ranks redeal'
+ }else if(g.tie||g.pair||phase==='roundEnd'||phase==='free'){
+  tag=phase==='free'?'Free Spin':g.tie?'Quick 21':phase==='roundEnd'?'Round '+g.round:'Round tiebreak';
+  if(g.pair){
+   info=comparePair();
+   label=g.lastCall?shortName(g.people[g.lastCall.caller])+' called '+(g.lastCall.up?'higher':'lower')+' • '+(phase==='redraw'?'Equal ranks':g.lastCall.correct?'Correct':'Incorrect'):'Ace high • Equal ranks redraw'
+  }else if(phase==='free'){
+   info='<h2>'+shortName(g.p)+'</h2>';label=g.p.held+' held • '+g.p.earned+'/2 earned'
+  }else{
+   info='<h2>'+(phase==='quick'?'Pick a number':esc(g.title))+'</h2>';
+   label=phase==='quick'?'No wheel • Alternate draws':phase==='qualified'?esc(g.results.at(-1).why):g.people.map(p=>shortName(p)+' &nbsp; '+p.points).join(' &nbsp; / &nbsp; ')
+  }
  }
  const special=!!tag;$('wheel').hidden=special;$('pot').hidden=special;$('wheelText').hidden=special;
  let x=$('special');
  if(!x){x=document.createElement('div');x.id='special';x.className='duel';$('center').append(x)}
- x.hidden=!special;
+ x.hidden=!special;if(!special)x.replaceChildren();
  if(special)x.innerHTML='<span class="kicker">'+tag+'</span>'+info+'<p class="sub">'+label+'</p>';
  else{
   one('pot','Playing for <strong>'+g.aim+'</strong> pts');
   one('wheelText',spinning?'In motion…':g.landed===null?'★ &nbsp; Aim for 21 &nbsp; ★':(Number(spaces[g.landed])?'Number ':'')+spaces[g.landed])
  }
 }
+function shirt(name){
+ return `<svg class="shirt" viewBox="0 0 360 318" role="img" aria-label="Fictional vintage Hall of Honor shirt for ${esc(name)}">
+ <defs><linearGradient id="cloth"><stop stop-color="#b2875d"/><stop offset=".2" stop-color="#fff2bf"/><stop offset=".52" stop-color="#fff6db"/><stop offset=".91" stop-color="#ead49a"/><stop offset="1" stop-color="#b4865b"/></linearGradient><pattern id="jersey" width="14" height="5" patternUnits="userSpaceOnUse"><path d="M1 0v5" stroke="#512748" stroke-opacity=".24" stroke-width="1"/></pattern>
+ <path id="fabric" d="M123 22Q180 43 237 22L309 57L351 133 286 166 268 137 274 293Q180 317 86 293L92 137 74 166 9 133 51 57Z"/></defs>
+ <use href="#fabric" fill="url(#cloth)" stroke="#ffd476" stroke-width="4"/><use href="#fabric" fill="url(#jersey)"/>
+ <path d="M119 24Q180 56 241 24M17 124l62 31m202 0 62-31" stroke="#a31b4c" stroke-width="10" fill="none"/><path d="M26 110l60 30m188 0 60-30" stroke="#112954" stroke-width="6" fill="none"/>
+ <path d="M53 57Q97 73 92 135M307 57Q263 73 268 135M89 282Q180 302 271 282" fill="none" stroke="#584039" stroke-width="2" stroke-dasharray="3 2"/>
+ <g text-anchor="middle" fill="#162650" font-family="Arial Black,Arial" font-weight="900">
+ <text x="180" y="101" font-size="${Math.min(27,210/Math.max(1,name.length))}" letter-spacing=".8">${esc(name.toUpperCase())}</text>
+ <text x="180" y="214" font-size="119" stroke="#a32149" stroke-width="7" paint-order="stroke">21</text>
+ <text x="180" y="248" font-size="13" textLength="149" lengthAdjust="spacingAndGlyphs" letter-spacing="1">★ HALL OF HONOR ★</text></g></svg>`
+}
 function feature(){
- let end=g.phase==='final',b=g.bonus;
- let scorepair=()=>g.people.map(p=>'<div class="line"><strong>'+shortName(p)+'</strong><b>'+fmt(p.credits)+' credits</b></div>').join('');
- if(end){
-  one('feature','<p class="kicker">★ &nbsp; Both pyramids complete &nbsp; ★</p><h2>Show results</h2><div class="finalGrid">'+g.results.map((r,i)=>'<div class="panel"><p class="kicker">Match '+(i+1)+'</p><h3>'+shortName(g.people[r.winner])+' won</h3>'+g.people.map((p,k)=>'<div class="line">'+shortName(p)+'<b>'+r.points[k]+' pts</b></div>').join('')+'<div class="line">Bonus pyramid<b>+'+fmt(r.bonus)+'</b></div><div class="mini">'+esc(r.why)+'</div></div>').join('')+'</div><div class="panel" style="margin-top:16px"><h3>Show credits</h3>'+scorepair()+'</div>');return
+ let b=g.bonus;
+ if(g.phase==='hall'){
+  one('feature','<div class="panel honor">'+shirt(g.p.name)+'<div><p class="kicker">★ &nbsp; Hall of Honor &nbsp; ★</p><h2>The Blackjack<br>Pyramid</h2><h3>'+shortName(g.p)+'</h3><div class="cardrow">'+hand(g.p).map(c=>tile(c,0)).join('')+'</div><p class="sub">Six face up • Exactly 21 • 500 game points for the two milestones</p><p class="mini">Session honor · Fictional shirt</p></div></div>');return
+ }
+ if(g.phase==='final'){
+  const champ=g.people[g.champion];
+  one('feature','<div class="destination"><div class="mars" aria-hidden="true"></div><div><p class="kicker">★ &nbsp; Game winner &nbsp; ★</p><h2>'+shortName(champ)+' • '+fmt(champ.game)+'</h2><h3>An all-expenses-paid trip to Mars!</h3><p class="mini">Fictional destination prize</p></div></div><div class="finalGrid">'+g.results.map((r,i)=>'<div class="panel"><p class="kicker">Match '+(i+1)+' • '+r.points.join(' – ')+'</p><h3>'+shortName(g.people[r.winner])+' won</h3><div class="line">Match award<b>+'+r.bonusPoints+'</b></div><div class="line">Bonus pyramid<b>+'+fmt(r.bonus)+'</b></div></div>').join('')+'</div><div class="tally">'+g.people.map(p=>'<b>'+shortName(p)+' &nbsp; '+fmt(p.game)+'</b>').join(' <span>GAME POINTS</span> ')+'</div>'+(g.hall.length?'<p class="kicker">Hall of Honor · '+g.hall.map(h=>esc(h.name)).join(', ')+'</p>':''));return
+ }
+ if(g.kind==='game'){
+  one('feature','<div class="panel"><p class="kicker">Final showdown • Game points tied</p><h2>'+fmt(g.p.game)+' – '+fmt(g.q.game)+'</h2>'+comparePair()+'<p>High ace • Equal ranks redraw</p></div>');return
  }
  if(!b){
-  one('feature','<div class="panel"><div class="kicker">★ &nbsp; Match '+g.match+' champion &nbsp; ★</div><h2>'+shortName(g.p)+'</h2><div class="prizes">'+g.people.map(p=>'<div class="line">'+shortName(p)+'<b>'+p.points+' pts &nbsp; · &nbsp; '+fmt(p.credits)+' credits</b></div>').join('')+'</div><div class="sub">'+esc(g.info)+'</div></div>');return
+  one('feature','<div class="panel"><div class="kicker">★ &nbsp; Match '+g.match+' champion &nbsp; ★</div><h2>'+shortName(g.p)+'</h2><div class="prizes">'+g.people.map(p=>'<div class="line">'+shortName(p)+'<b>'+p.points+' match pts &nbsp; · &nbsp; '+fmt(p.game)+' game points</b></div>').join('')+'</div><div class="tag">'+(g.sweep?'60–0 SWEEP • +100 AND ONE MULLIGAN':'+'+g.results.at(-1).bonusPoints+' GAME POINTS')+'</div></div>');return
  }
  let n=0,waiting=['memory','flash'].includes(g.phase),during=g.phase==='answer',ready=g.phase==='call';
  let lines=[1,2,3,4].map((size,r)=>{
@@ -456,44 +637,49 @@ function feature(){
   }).join('')+'</div></div>'
  }).join('');
  let status=b.keep.filter(Boolean).length,tot=b.cards.filter((_,i)=>b.keep[i]&&i>=[0,1,3,6][b.row]&&i<[1,3,6,10][b.row]);
- one('feature','<div class="featureTop"><div><div class="kicker">Bonus pyramid &nbsp; / &nbsp; '+shortName(g.p)+'</div><h2>'+(waiting?'The memory clue':g.phase==='bonusEnd'?'Pyramid complete':'Row '+(b.row+1)+' of 4')+'</h2></div><div class="tag">'+status+' / 10 kept</div></div><div class="bonusLayout"><div class="bonusBoard">'+lines+'</div><div class="panel"><div class="mini">Bonus credits</div><div class="big">'+fmt(b.credits)+'</div><div class="sub">'+(waiting?'Watch card 5':g.phase==='bonusEnd'?'Show balance '+fmt(g.p.credits):'Row hand &nbsp; '+total(tot))+'</div><div class="prizes">'+[0,1,2,3].map(r=>'<div class="line"><span>Row '+(r+1)+'</span><b>'+(b.rows[r]?'+'+b.rows[r].value:r===0?'Warm-up':'21 → '+prize.exact[r])+'</b></div>').join('')+'</div><div class="mini">All ten retained</div><h3>+2,000 credits</h3></div></div>')
+ one('feature','<div class="featureTop"><div><div class="kicker">Bonus pyramid &nbsp; / &nbsp; '+shortName(g.p)+' • '+fmt(g.p.game)+' game points</div><h2>'+(waiting?'The memory clue':g.phase==='bonusEnd'?'Pyramid complete':'Row '+(b.row+1)+' of 4')+'</h2></div><div class="tag">'+status+' / 10 kept</div></div><div class="bonusLayout"><div class="bonusBoard">'+lines+'</div><div class="panel"><div class="mini">Bonus game points</div><div class="big">'+fmt(b.points)+'</div><div class="sub">'+(waiting?'Watch card 5':g.phase==='bonusEnd'?status+' retained':'Row total &nbsp; '+total(tot))+'</div><div class="prizes">'+[0,1,2,3].map(r=>'<div class="line"><span>Row '+(r+1)+'</span><b>'+(b.rows[r]?'+'+b.rows[r].value:['Black J / A♠','BJ +250','21 +200','21 +300'][r])+'</b></div>').join('')+'</div><div class="mini">'+(b.perfect?'Perfect pyramid':b.mulligan?(g.phase==='bonusEnd'?'Mulligan unused':'1 Mulligan left'):b.used!==null?'Mulligan used • Row '+(b.used+1):'Perfect pyramid')+'</div><h3>'+(b.perfect?'All ten +2,000':g.phase==='bonusEnd'?'Perfect bonus +0':b.mulligan?'Before a row starts':'All ten +2,000')+'</h3></div></div>')
 }
+
 const actBtn=(key,label,main=false)=>btn(key,label,main?'primary':'');
 function controls(){
  let ph=g.phase,k='',extra='',title=g.title,info=g.info;
  $('actions').className=ph==='offers'?'multi':'';
  switch(ph){
  case 'main':case 'spin':
-   k=btn('spin',ph==='spin'?'Spinning…':'↻ &nbsp; Spin','primary spin',ph==='spin')+btn('stand','Stand','stand',ph==='spin'||!hand(g.p).length);break;
- case 'quick':k=btn('stand','Stand','stand',!hand(g.p).length);break;
- case 'look':k=actBtn('mine','Take &amp; end turn',true)+(g.deck.length?actBtn('dropMine','Discard &amp; spin again'):actBtn('noStock','Deck empty · Leave hidden'));break;
+   k=btn('spin',ph==='spin'?'Spinning…':'↻ &nbsp; Spin','primary spin',ph==='spin')+btn('stand','Stand','stand',ph==='spin'||!g.mayStand);break;
+ case 'free':k=actBtn('use','Use Free Spin',true)+actBtn('save','Save it');break;
+ case 'hall':k=actBtn('next','Continue round',true);break;
+ case 'quick':k=btn('stand','Stand','stand',!g.mayStand);break;
+ case 'look':k=actBtn('mine','Take it',true)+actBtn('keepHidden','Save it for later')+btn('dropMine','Discard it','',!g.deck.length);if(!g.deck.length)info+=' No discards left.';break;
  case 'offers':
-  k=actBtn('mine','Take mine · End turn',true)+actBtn('theirs','Take theirs · End turn',true)+btn('dropMine','Replace mine face down','',!g.deck.length)+btn('dropOther','Replace theirs face down','',!g.deck.length)+btn('pass','No move · Spin again','last');
+  k=actBtn('mine','Take mine · End turn',true)+actBtn('theirs','Take theirs · End turn',true)+btn('dropMine','Replace mine face down','',!g.deck.length)+btn('dropOther','Replace theirs face down','',!g.deck.length)+btn('dropBoth','Replace both face down','',g.deck.length<2)+btn('pass','No move · Spin again');
   info+=' No take means spin again.';if(!g.deck.length)info+=' The deck is empty.';break;
  case 'swap':case 'swapTo':k=actBtn('pass','Keep hand &amp; spin again');break;
- case 'sudden':case 'call':k=actBtn('higher','▲ Higher',true)+actBtn('lower','▼ Lower');break;
+ case 'sudden':case 'call':k=actBtn('higher','▲ Higher',true)+actBtn('lower','▼ Lower')+(g.canReplace?actBtn('mulligan','Use Mulligan'):'');break;
  case 'redraw':k=actBtn('next','Deal new pair',true);break;
  case 'roundEnd':k=actBtn('next',g.round===3?g.people[0].points===g.people[1].points?'Quick 21':'Match result':'Next round',true);break;
- case 'qualified':k=actBtn('next','Bonus pyramid',true);title='Up next • Ten cards';info='Keep all ten for the grand prize. Compare each card with its own row reference.';break;
+ case 'qualified':k=actBtn('next','Continue to Bonus Pyramid',true);break;
  case 'memory':k=actBtn('next','Show clue',true);break;
  case 'rowEnd':k=actBtn('next','Next row',true);break;
- case 'bonusEnd':k=actBtn('next',g.match===1?'Start match 2':'Show results',true);extra='Row 4 • '+g.bonus.rows[3].label+'  +'+g.bonus.rows[3].value;break;
+ case 'bonusEnd':k=actBtn('next',g.match===1?'Start match 2':g.people[0].game===g.people[1].game?'Final showdown':'Show results',true);break;
  case 'final':k=actBtn('reset','New show',true);break;
  case 'answer':case 'flash':k='<span class="tag">'+(ph==='flash'?'Memory clue':'Call resolved')+'</span>';break;
  default:k='<span class="tag">Select a lit card</span>'
  }
- if(!g.bonus&&ph!=='final'&&ph!=='qualified'&&g.events.length)extra=ph==='roundEnd'?g.events.slice(-3).join('  /  '):g.events.at(-1);
+ if(!g.bonus&&!g.tie&&g.kind!=='game'&&!['final','qualified','hall'].includes(ph)&&g.events.length)extra=ph==='roundEnd'?g.events.slice(-3).join('  /  '):g.events.at(-1);
  one('announce','<h2>'+esc(title)+'</h2><p>'+esc(info)+'</p>'+(extra?'<div class="event">'+esc(extra)+'</div>':''));
  one('actions',k)
 }
 let g=new Show(),rot=0,prior=null,clock=null,animation=null;
-const modal=$('modal'),slow=matchMedia('(prefers-reduced-motion: reduce)');
+const modal=$('modal'),slow={matches:matchMedia('(prefers-reduced-motion: reduce)').matches};document.body.classList.toggle('still',slow.matches);
 function render(focus=false){
  document.body.dataset.phase=g.phase;
- let far=!!g.bonus||['qualified','final'].includes(g.phase);
+ document.body.dataset.turn=g.turn;
+ $('desk').classList.toggle('dock',['main','spin','quick','free'].includes(g.phase));
+ let far=!!g.bonus||g.kind==='game'||g.phase==='hall'||g.phase==='final'||(g.phase==='qualified'&&!g.tie);
  $('arena').hidden=far;$('feature').hidden=!far;
  one('road',g.phase==='final'?'Show complete':'<span>Match '+g.match+' / 2</span><i class="sep"></i><span>'+(g.tie?'Tie':g.bonus?'Bonus':'Round')+'</span><div class="steps">'+[1,2,3,4].map(i=>'<span class="step '+(i===4?'star ':'')+((g.bonus?4:g.round)===i?'here':i<g.round||g.bonus?'past':'')+'" aria-label="'+(i===4?'Bonus':'Round '+i)+'">'+(i===4?'★':i)+'</span>').join('')+'</div>');
- if(far)feature();else{player(0);player(1);middle()}
+ if(far){if($('special'))one('special','');feature()}else{player(0);player(1);middle()}
  controls();
  if(focus&&!modal.open){let el=document.querySelector('#arena:not([hidden]) .playable,#actions button:not(:disabled)');if(el)el.focus({preventScroll:true})}
 }
@@ -504,16 +690,106 @@ function startTimer(){
  if(!clock||modal.open)return;clock.at=performance.now();
  clock.id=setTimeout(()=>{let fn=clock.fn;clock=null;fn();render(keyMode)},clock.ms)
 }
-function spin(){
- let i=g.spin();if(i===undefined)return;
- let ms=slow.matches?250:2150,from=rot;
- rot+=1080+((360-i*36-rot%360)+360)%360;
- let wheel=$('rotor');animation=wheel.animate([{transform:'rotate('+from+'deg)'},{transform:'rotate('+rot+'deg)'}],{duration:ms,easing:'cubic-bezier(.16,.62,.12,1)',fill:'forwards'});
- if(slow.matches)animation.finish();
- later(ms+60,()=>{wheel.style.transform='rotate('+rot+'deg)';animation.cancel();animation=null;g.land()})
+
+
+// Mechanical, paper and crowd effects only. Independent of card and wheel randomness.
+const fx={
+ ctx:null,muted:false,level:.55,
+ unlock(){
+  try{
+   if(!this.ctx){
+    const Audio=window.AudioContext||window.webkitAudioContext;if(!Audio)return;
+    let c=this.ctx=new Audio({latencyHint:'interactive'});
+    this.gain=c.createGain();this.gain.gain.value=this.muted?0:this.level;
+    this.meter=c.createAnalyser();this.meter.fftSize=512;
+    this.gain.connect(this.meter);this.meter.connect(c.destination);
+    let a=this.noise=c.createBuffer(1,c.sampleRate*2,c.sampleRate),d=a.getChannelData(0);
+    for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1
+   }
+   if(this.ctx.state!=='running')this.ctx.resume().catch(()=>{})
+  }catch{this.ctx=null}
+ },
+ volume(){
+  if(this.gain)this.gain.gain.setTargetAtTime(this.muted?0:this.level,this.ctx.currentTime,.008);
+  let b=$('sound');b.textContent=this.muted?'Sound off':'Sound on';b.setAttribute('aria-pressed',String(!this.muted));
+ },
+ hit(freq,duration,amp,delay=0,paper=false,end=freq){
+  let c=this.ctx;if(!c||this.muted||!this.level||!this.noise)return;
+  let t=c.currentTime+delay,node=c.createGain(),s;
+  if(paper){
+   s=c.createBufferSource();s.buffer=this.noise;
+   let f=c.createBiquadFilter();f.type='bandpass';f.frequency.value=freq;f.Q.value=.85;
+   s.connect(f);f.connect(node)
+  }else{
+   s=c.createOscillator();s.type='sine';s.frequency.setValueAtTime(freq,t);
+   s.frequency.exponentialRampToValueAtTime(end,t+duration);s.connect(node)
+  }
+  node.gain.setValueAtTime(.00001,t);node.gain.linearRampToValueAtTime(amp,t+Math.min(.005,duration*.09));
+  node.gain.exponentialRampToValueAtTime(.00001,t+duration);node.connect(this.gain);
+  if(paper)s.start(t,Math.random()*.4);else s.start(t);s.stop(t+duration+.005)
+ },
+ peg(final=false,delay=0){
+  this.hit(final?1200:2450,final?.12:.046,final?.38:.21,delay,true);
+  this.hit(final?325:715,final?.14:.038,final?.22:.092,delay,false,final?165:515)
+ },
+ paper(swap=false){
+  this.hit(3200,.21,.20,0,true);this.hit(720,.1,.32,.075,true);
+  if(swap){this.hit(1650,.42,.23,.16,true);this.hit(560,.11,.33,.38,true)}
+ },
+ loss(){this.hit(235,.34,.16,0,false,87);this.hit(890,.12,.15,0,true)},
+ ring(large=0){
+  this.hit(1110,.83,.113);this.hit(2213,.48,.041);this.hit(3322,.29,.022);
+  if(large){
+   this.hit(485,1.32,.08,0,false,483);this.hit(72,.66,.16,0,false,44);
+   this.hit(1300,1.3,.13,.06,true);
+   for(let i=0;i<large*47;i++){
+    const p=i/(large*47);
+    this.hit(700+2150*Math.random(),.09+Math.random()*.12,(.19+.17*Math.random())*(1-.84*p),.045+p*.85*large+Math.random()*.05,true)
+   }
+  }
+ }
+};
+function cue(was,k){
+ const phase=g.phase;
+ if(phase==='spin')return;
+ if(phase==='hall'||phase==='final'||(phase==='bonusEnd'&&g.bonus.perfect))return fx.ring(2);
+ if(phase==='qualified'||phase==='roundEnd'||(was==='answer'&&['rowEnd','bonusEnd'].includes(phase)&&g.bonus.rows.at(-1).value))return fx.ring(1);
+ if(phase==='answer')return g.bonus.keep[g.bonus.i]?fx.ring():fx.loss();
+ if(was==='answer')return;
+ if(was==='blindOther'||was==='swapTo'||k==='theirs'||k==='dropBoth')fx.paper(true);
+ else if(['look','offers','redraw','sudden','flash'].includes(phase)||was==='quick'||k==='mine'||k==='keepHidden'||k==='mulligan'||k?.startsWith('drop')||(was==='spin'&&g.title.includes('reveals')))fx.paper();
+ if(g.title.includes('Bust')||g.title.includes('already up'))fx.loss();
+ else if(phase==='offer'||g.title.includes('+')||g.title.includes('earns one'))fx.ring()
 }
-// The animated nodes contain public position numbers only. The board keeps
-// its slot numbers when the new card backs settle.
+let wheelStats=null;
+function spin(){
+ if(g.phase!=='main')return;
+ const i=g.spin(),from=rot,to=from+720+((720-i*36-from%360)%360),duration=slow.matches?210:2310;
+ const rotor=$('rotor'),pin=$('flapper'),pegAt=x=>Math.floor((x+6)/12);
+ let start=performance.now(),pauseAt=0,frame,angle=from,last=-200,done=false;
+ const stats=wheelStats={from,to,i,duration,contacts:0,clicks:0,settled:false};
+ function paint(now,finish=false){
+  if(done)return;
+  let elapsed=now-start,t=Math.min(1,Math.max(0,elapsed/duration));
+  let target=finish||slow.matches?to:from+(to-from)*(1-(1-t)**3);
+  let n=pegAt(target)-pegAt(angle);
+  if(n&&!slow.matches){
+   stats.contacts+=n;last=elapsed;
+   for(let j=0;j<n;j++){fx.peg(false,.012*j/n);stats.clicks++}
+  }
+  angle=target;rotor.style.transform='rotate('+angle+'deg)';
+  const age=elapsed-last,deflect=finish?0:-21*Math.cos(age*.038)*Math.exp(-age/55);
+  pin.setAttribute('transform','rotate('+deflect+' 300 22)');
+  if(!finish&&t<1&&!slow.matches)frame=requestAnimationFrame(paint)
+ }
+ const group={pause(){cancelAnimationFrame(frame);pauseAt=performance.now()},play(){start+=performance.now()-pauseAt;frame=requestAnimationFrame(paint)},cancel(){done=true;cancelAnimationFrame(frame);pin.removeAttribute('transform')}};
+ animation=group;frame=requestAnimationFrame(paint);
+ later(duration+18,()=>{
+  cancelAnimationFrame(frame);paint(performance.now(),true);group.cancel();animation=null;
+  rot=to;stats.settled=true;fx.peg(true);g.land();cue('spin')
+ })
+}
+
 function crossBacks({w,i,j}){
  const boards=[$('p'+w),$('p'+(1-w))];
  const slots=[i,j].map((slot,k)=>boards[k].querySelectorAll('.pyramid .card')[slot]);
@@ -540,55 +816,65 @@ function crossBacks({w,i,j}){
  }
  const group={pause:()=>moves.forEach(m=>m.pause()),play:()=>moves.forEach(m=>m.play()),cancel(){moves.forEach(m=>m.cancel());nodes.forEach(n=>n.remove())}};
  animation=group;
- later(duration+35,()=>{group.cancel();animation=null})
+ later(duration+35,()=>{group.cancel();animation=null;fx.paper()})
 }
 
 function doPlay(k){
- let movement=null;
+ let movement=null,was=g.phase;
+ if(k==='use'||k==='save')g.free(k==='use');
+ else if(k==='mulligan')g.replaceRef();
+ else
  if(k==='spin')spin();else if(k==='stand')g.stand();
  else if(k.startsWith('pick-')){let [,w,i]=k.split('-');if(g.phase==='blindOther')movement={w:g.turn,i:g.pick,j:+i};
   g.choose(+w,+i)}
- else if(k==='higher'||k==='lower'){g.call(k==='higher');if(g.phase==='answer')later(1650,()=>g.afterCall())}
+ else if(k==='higher'||k==='lower'){g.call(k==='higher');if(g.phase==='answer')later(1650,()=>{g.afterCall();cue('answer')})}
  else if(k==='next'){
    let r=g.round,m=g.match;g.next();
-   if(g.phase==='flash')later(3200,()=>g.prompt());
+   if(g.phase==='flash')later(3200,()=>{g.prompt();fx.paper()});
    if(g.match!==m||g.round!==r){rot=0;$('rotor').style.transform='rotate(0deg)'}
  }else g.decide(k);
- render(keyMode);
+ cue(was,k);render(keyMode);
  if(movement&&g.phase==='main')crossBacks(movement)
 }
 let keyMode=false;
 document.addEventListener('keydown',e=>{if(e.key==='Tab')keyMode=true;if(e.repeat&&(e.key===' '||e.key==='Enter'))e.preventDefault()});
 document.addEventListener('pointerdown',()=>keyMode=false);
+
 const rules=`
-<p>Two people share one screen. Use <strong>Edit names</strong> to choose your names. Play two matches, each followed by a bonus pyramid for its winner. You can win both trips.</p>
-<h3>Win a match</h3>
-<p>Rounds 1, 2 and 3 award <strong>10, 20 and 30 match points</strong>. A fresh shuffled deck deals twelve different cards without jokers. Each contestant gets six hidden slots. Get closer to 21 than your opponent without going over. An ace counts as 1 or 11, faces count as 10. A bust ends that hand immediately.</p>
-<p>Spin the ten equal spaces. A number reveals that exact slot. You can then spin again or stand. If that number is already up, <strong>your turn ends</strong>. Play passes to the other contestant if they can play. If they already stood, busted or finished six cards, the round ends immediately and the hands are scored. Standing locks your score, but your remaining hidden cards can still be traded. Exposed cards on the other board are always protected.</p>
-<h3>Four special spaces</h3>
-<p><strong>Your choice.</strong> Exchange one of your face-up cards with one hidden on your own board, or leave your hand alone.</p>
-<p><strong>Sneak peek.</strong> Inspect one of your hidden cards. Take it, or discard it for a fresh face-down card. Peeks are visible to both people on this shared screen.</p>
-<p><strong>Blind trade.</strong> Choose one hidden slot of yours, then choose one hidden slot on the other board. The two cards exchange places face down. Slot numbers stay with the boards. You spin again.</p>
-<p><strong>Bonus / Open trade.</strong> Earn 25 credits. Pick one hidden slot on each side to view the pair. Take your own card, or take theirs and send yours to their vacated slot face down. Either take exposes a card in your selected slot and ends your turn. Instead, replace either offered card face down or leave both alone and spin again. Discards stay out until the round ends.</p>
-<h3>Tied match</h3>
-<p>Play one <strong>Quick 21</strong> with fresh boards. Pick one numbered card at a time without the wheel and alternate turns. You may stand. If scores tie or both bust, one player calls higher or lower against a new reference. A correct call wins the match. An incorrect call gives the other player the win.</p>
-<h3>Bonus pyramid</h3>
-<p>Watch the one-time flash of card 5. Make ten calls, always against <strong>the reference at the left of the current row</strong>. A correct call or equal rank keeps the card face up. A miss shows briefly, then turns down. All ten slots are played. References never count in row totals.</p>
-<p>Row 1 has no prize. Both cards in row 2 must be retained and make 21. In rows 3 and 4 a retained combination of 21 pays even on a partial row. Otherwise only a completely retained row under 21 pays. All ten retained add the grand prize.</p>
-<h3>Illustrative credits</h3>
-<p>Two-card natural +100. Five safe cards +150. Six safe cards +300. Open trade +25. Exact 21 in rows 2, 3 and 4 earns +200, +350 and +500 respectively. Full under-21 rows 3 and 4 earn +75 and +125. All ten add +2,000. Credits carry across both matches and never change match points. No money, fees or redeemable prizes.</p>
-<h3>Provisional rules for Review 02</h3>
-<div class="note">
-<p>Opening turns alternate by round, with Player 2 starting match 2. Stand is available after the first reveal. At 21 you may continue. Six cards finish your hand. When only one player remains, taking a special-space card that ends the turn still returns play to that contestant. Repeating an exposed number ends the round.</p>
-<p>Your choice swaps the old card into the selected hidden slot. A swap or a peek taken ends the turn. Declining, rejecting or lacking an eligible move leaves you the spin. With no stock left, a peek may be left hidden and replacement buttons are disabled.</p>
-<p>Tied main rounds and double busts give zero points. Equal scores never favor a hand length. Each hand prize pays once per player per round, so five and six can both pay. Quick 21 has no awards. Its first draw goes to the player who did not start round 3. The match opener calls sudden death, with a fresh pair on equal ranks.</p>
-<p>For higher or lower the order is 2 through 10, J, Q, K, A. For hand totals an ace is flexible. Any retained subset making 21 earns one exact award for that row. All credit values are examples.</p></div>`;
+<p class="note"><strong>Two players, two matches, one game.</strong> Pass the controls to the player whose board lights up. Match points decide who plays each Bonus Pyramid. Your game points add up across both matches, including both bonus rounds. Highest total wins a fictional all-expenses-paid trip to Mars. No fees, wagers, cash value or real prizes.</p>
+<h3>Race to 21</h3>
+<p>Each match has three rounds worth 10, 20 and 30 match points. Each round deals two six-card pyramids from one fresh shuffled 52-card deck. Aces count as 1 or 11, face cards as 10. Get closest to 21 without going over. Hand length never breaks a tie.</p>
+<p>Spin or stand after revealing a card. Stand ends your play. Your hidden cards are still eligible for trades. A bust or six face-up cards completes your hand. If your opponent busts, stand to win or keep spinning for achievements and risk a bust too.</p>
+<h3>Ten equal wheel spaces</h3>
+<p><strong>1 to 6.</strong> Turn up that slot and spin again or stand. Already up? Your turn ends. If your opponent is done, the round scores immediately unless you use a Free Spin.</p>
+<p><strong>Your Choice / Free Spin.</strong> Exchange one of your face-up cards for one of your hidden cards to end your turn, or keep your hand and spin again. With no cards up, earn a Free Spin instead and spin again.</p>
+<p><strong>Free Spins.</strong> Earn at most two per player per match, even if spent. Carry them across rounds in that match. Use one to keep playing after a repeated number, a Your Choice exchange or a Sneak Peek or Open Trade take. Save it to accept the normal outcome. No rescue from a bust, stand, six cards or settled round. If a take or exchange leaves only you playing, you already continue for free.</p>
+<p><strong>Sneak Peek.</strong> Choose one of your hidden cards. Both players see the peek. <strong>Take it</strong> to turn it up and end your turn unless you use an eligible Free Spin. <strong>Save it for later</strong> leaves the very same card hidden in its original slot, with no reminder. <strong>Discard it</strong> deals a fresh hidden replacement. After saving or discarding, spin again.</p>
+<p><strong>Blind Trade.</strong> Pick a hidden card on your board, then one on the other board. Both move face down. Spin again.</p>
+<p><strong>Bonus / Open Trade.</strong> Gain 25 game points every time. Choose one hidden card per board and see both. Take yours or take theirs to end your turn. Taking theirs moves yours face down into their slot. Otherwise replace either or both with fresh hidden cards, or do nothing and spin again. Discards stay out. No eligible pair? Spin again. Revealed opponent cards never move.</p>
+<h3>Game points in each round</h3>
+<p>Each milestone pays once per player per main round. A two-card natural blackjack earns <strong>100</strong>. Five Face Up at 21 or less earns <strong>200</strong>. Full Face at 21 or less adds <strong>300</strong> for <strong>500</strong> combined. No separate award for a longer 21.</p>
+<p>Six up at exactly 21 is <strong>The Blackjack Pyramid</strong>. Enter this session’s Hall of Honor with a fictional personalized shirt. The honor adds no extra points and play continues.</p>
+<h3>Ties and match results</h3>
+<p>Equal totals or two busts send a round to Higher or Lower. Next player in turn order calls against a fresh reference. A correct call wins the round points, a miss awards them to the opponent. Aces high, twos low, J below Q below K. Matching ranks mean a new pair for the same caller.</p>
+<p><strong>60–0</strong> earns 100 game points and one Mulligan. <strong>50–10</strong> earns 40. <strong>40–20</strong> earns 20. At <strong>30–30</strong>, play Quick 21. Alternate choosing hidden cards or standing, without the wheel. A tie or double bust goes to Higher or Lower, with the match opener calling. Quick 21 decides who plays the bonus only. It adds no game points. Review both hands before continuing.</p>
+<h3>Bonus Pyramid</h3>
+<p>Watch card 5 flash once. Call all ten cards higher or lower than the fixed reference to the left of their own row. Correct and matching ranks stay up. A miss turns down. With a sweep, optionally replace one reference before the first call of its row. Its random replacement is final.</p>
+<p>Count <strong>all</strong> retained cards in the row, excluding the reference. Use blackjack values for totals. Each row pays once.</p>
+<p><strong>1</strong> &nbsp; J♠ or J♣ earns 100. A♠ earns 250.<br>
+<strong>2</strong> &nbsp; Both retained for a natural blackjack earns 250.<br>
+<strong>3</strong> &nbsp; Two or three retained totaling 21 earn 200. All three under 21 earn 50.<br>
+<strong>4</strong> &nbsp; Two to four retained totaling 21 earn 300. All four under 21 earn 300.</p>
+<p>No under-21 award on an incomplete row. Keep all ten to add <strong>2,000</strong> to your row awards.</p>
+<p class="note"><strong>Review rule</strong> · If game points tie after both matches, the player who sat out the last bonus calls one Higher or Lower showdown for the game. Equal ranks redraw. No points change.</p>
+`;
+
 function popup(k){
  prior=document.activeElement;
  if(clock){clearTimeout(clock.id);clock.ms=Math.max(0,clock.ms-(performance.now()-clock.at))}
  if(animation)animation.pause();
  let heading=k==='rules'?'How to play':k==='names'?'Contestant names':'Restart the show?';
- let html=k==='rules'?rules+'<div class="buttonline">'+btn('close','Back to the stage','primary')+'</div>':k==='reset'?'<p>Both match scores, credit totals and all current cards will be cleared. Your contestant names will stay.</p><div class="buttonline">'+btn('close','Cancel')+btn('restart','Restart show','primary')+'</div>':'<form id="profile">'+g.people.map((p,i)=>'<label>Player '+(i+1)+'<input autocomplete="off" name="p'+i+'" required maxlength="12" value="'+esc(p.name)+'"></label>').join('')+'<p role="alert" id="invalid"></p><div class="buttonline"><button class="btn primary" type="submit">Save names</button></div></form>';
+ let html=k==='rules'?rules+'<div class="buttonline">'+btn('close','Back to the stage','primary')+'</div>':k==='reset'?'<p>Both match scores, game points and all current cards will be cleared. Your contestant names will stay.</p><div class="buttonline">'+btn('close','Cancel')+btn('restart','Restart show','primary')+'</div>':'<form id="profile">'+g.people.map((p,i)=>'<label>Player '+(i+1)+'<input autocomplete="off" name="p'+i+'" required maxlength="12" value="'+esc(p.name)+'"></label>').join('')+'<p role="alert" id="invalid"></p><div class="buttonline"><button class="btn primary" type="submit">Save names</button></div></form>';
  modal.innerHTML='<div class="modalHead"><h2 id="modalTitle">'+heading+'</h2><button aria-label="Close" data-act="close">×</button></div><div class="modalBody">'+html+'</div>';
  if(k==='names')$('profile').onsubmit=e=>{
   e.preventDefault();let names=[0,1].map(i=>e.target.elements['p'+i].value.trim());
@@ -601,10 +887,16 @@ function popup(k){
 modal.onclose=()=>{if(animation)animation.play();startTimer();if(prior?.isConnected)prior.focus({preventScroll:true})};
 document.addEventListener('click',e=>{
  const b=e.target.closest('button[data-act]');if(!b||b.disabled)return;const k=b.dataset.act;
+ fx.unlock();
+ if(k==='sound'){fx.muted=!fx.muted;if(!fx.muted&&!fx.level){fx.level=.55;$('volume').value=55}fx.volume();if(!fx.muted)fx.peg(true);return}
  if(k==='close'){modal.close();return}
  if(k==='restart'){clearTimeout(clock?.id);clock=null;animation?.cancel();animation=null;rot=0;$('rotor').style.transform='rotate(0deg)';g=new Show(randomIndex,g.people.map(p=>p.name));modal.close();render();return}
  if(['names','rules','reset'].includes(k)){popup(k);return}
  if(!modal.open&&!clock)doPlay(k)
 });
+$('volume').oninput=e=>{fx.unlock();fx.level=+e.target.value/100;fx.muted=!fx.level;fx.volume()};
+$('volume').onchange=()=>fx.peg(true);
+$('motion').checked=slow.matches;
+$('motion').onchange=e=>{if(clock&&g.phase==='spin'){e.target.checked=slow.matches;return}slow.matches=e.target.checked;document.body.classList.toggle('still',slow.matches)};
 one('wheel',wheelSVG());render();
 </script></body></html>
